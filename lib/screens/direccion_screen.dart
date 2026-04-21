@@ -33,19 +33,17 @@ class _DireccionScreenState extends State<DireccionScreen> {
             return Center(child: Text('Error: ${snapshot.error}'));
           } else if (snapshot.hasData) {
             return ListView(
-              children: snapshot.data!
-                  .map((direccion) {
-                    final persona = DataService.getPersonaById(direccion.personaId);
-                    return InfoCard(
-                      title: direccion.ciudad,
-                      subtitle:
-                          '${persona?.nombre ?? 'Desconocido'} ${persona?.apellido ?? ''}',
-                      description: direccion.direccionCompleta,
-                      icon: Icons.location_on,
-                      backgroundColor: Colors.orange,
-                    );
-                  })
-                  .toList(),
+              children: snapshot.data!.map((direccion) {
+                final persona = DataService.getPersonaById(direccion.personaId);
+                return InfoCard(
+                  title: direccion.ciudad,
+                  subtitle:
+                      '${persona?.nombre ?? 'Desconocido'} ${persona?.apellido ?? ''}',
+                  description: direccion.direccionCompleta,
+                  icon: Icons.location_on,
+                  backgroundColor: Colors.orange,
+                );
+              }).toList(),
             );
           }
           return Center(child: Text('No hay datos'));

@@ -1,12 +1,12 @@
 name: miapp
 description: Aplicación móvil Flutter para visualizar información de tablas (sexo, persona, dirección, teléfono, estado civil).
 
-publish_to: 'none'
+publish_to: "none"
 
 version: 1.0.0+1
 
 environment:
-  sdk: '>=3.0.0 <4.0.0'
+  sdk: ">=3.0.0 <4.0.0"
 
 dependencies:
   flutter:

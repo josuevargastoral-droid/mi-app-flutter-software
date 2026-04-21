@@ -20,10 +20,7 @@ class _SexoScreenState extends State<SexoScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: Text('Tabla Sexo'),
-        backgroundColor: Colors.blue,
-      ),
+      appBar: AppBar(title: Text('Tabla Sexo'), backgroundColor: Colors.blue),
       body: FutureBuilder<List<Sexo>>(
         future: futureSexos,
         builder: (context, snapshot) {
@@ -34,13 +31,15 @@ class _SexoScreenState extends State<SexoScreen> {
           } else if (snapshot.hasData) {
             return ListView(
               children: snapshot.data!
-                  .map((sexo) => InfoCard(
-                        title: sexo.nombre,
-                        subtitle: 'ID: ${sexo.id}',
-                        description: sexo.descripcion,
-                        icon: Icons.person,
-                        backgroundColor: Colors.blue,
-                      ))
+                  .map(
+                    (sexo) => InfoCard(
+                      title: sexo.nombre,
+                      subtitle: 'ID: ${sexo.id}',
+                      description: sexo.descripcion,
+                      icon: Icons.person,
+                      backgroundColor: Colors.blue,
+                    ),
+                  )
                   .toList(),
             );
           }

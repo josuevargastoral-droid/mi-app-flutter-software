@@ -34,22 +34,25 @@ class _PersonaScreenState extends State<PersonaScreen> {
           } else if (snapshot.hasData) {
             return ListView(
               children: snapshot.data!
-                  .map((persona) => InfoCard(
-                        title: '${persona.nombre} ${persona.apellido}',
-                        subtitle: 'Cédula: ${persona.cedula}',
-                        description:
-                            '${persona.email}\nNacimiento: ${persona.fechaNacimiento.toString().split(' ')[0]}',
-                        icon: Icons.person_outline,
-                        backgroundColor: Colors.green,
-                        onTap: () {
-                          ScaffoldMessenger.of(context).showSnackBar(
-                            SnackBar(
-                              content: Text(
-                                  '${persona.nombre} ${persona.apellido}'),
+                  .map(
+                    (persona) => InfoCard(
+                      title: '${persona.nombre} ${persona.apellido}',
+                      subtitle: 'Cédula: ${persona.cedula}',
+                      description:
+                          '${persona.email}\nNacimiento: ${persona.fechaNacimiento.toString().split(' ')[0]}',
+                      icon: Icons.person_outline,
+                      backgroundColor: Colors.green,
+                      onTap: () {
+                        ScaffoldMessenger.of(context).showSnackBar(
+                          SnackBar(
+                            content: Text(
+                              '${persona.nombre} ${persona.apellido}',
                             ),
-                          );
-                        },
-                      ))
+                          ),
+                        );
+                      },
+                    ),
+                  )
                   .toList(),
             );
           }

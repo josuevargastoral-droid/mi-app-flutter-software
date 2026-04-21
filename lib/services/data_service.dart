@@ -115,7 +115,11 @@ class DataService {
     EstadoCivil(id: 2, nombre: 'Casado', descripcion: 'Persona casada'),
     EstadoCivil(id: 3, nombre: 'Divorciado', descripcion: 'Persona divorciada'),
     EstadoCivil(id: 4, nombre: 'Viudo', descripcion: 'Persona viuda'),
-    EstadoCivil(id: 5, nombre: 'Unión Libre', descripcion: 'Pareja en unión libre'),
+    EstadoCivil(
+      id: 5,
+      nombre: 'Unión Libre',
+      descripcion: 'Pareja en unión libre',
+    ),
   ];
 
   // Métodos para obtener datos

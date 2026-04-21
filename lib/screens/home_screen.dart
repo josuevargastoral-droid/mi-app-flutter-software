@@ -101,7 +101,7 @@ class HomeScreen extends StatelessWidget {
                     color: Colors.grey.withOpacity(0.3),
                     spreadRadius: 2,
                     blurRadius: 5,
-                  )
+                  ),
                 ],
               ),
               child: Column(
@@ -109,10 +109,7 @@ class HomeScreen extends StatelessWidget {
                 children: [
                   Text(
                     'Información de la Aplicación',
-                    style: TextStyle(
-                      fontSize: 16,
-                      fontWeight: FontWeight.bold,
-                    ),
+                    style: TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
                   ),
                   SizedBox(height: 8),
                   Text(
@@ -127,10 +124,7 @@ class HomeScreen extends StatelessWidget {
                     'Programa: Tecnologías de la Información',
                     style: TextStyle(fontSize: 12),
                   ),
-                  Text(
-                    'Versión: 1.0.0',
-                    style: TextStyle(fontSize: 12),
-                  ),
+                  Text('Versión: 1.0.0', style: TextStyle(fontSize: 12)),
                 ],
               ),
             ),
@@ -163,10 +157,7 @@ class HomeScreen extends StatelessWidget {
         ),
         title: Text(
           title,
-          style: TextStyle(
-            fontWeight: FontWeight.bold,
-            fontSize: 16,
-          ),
+          style: TextStyle(fontWeight: FontWeight.bold, fontSize: 16),
         ),
         subtitle: Text(description),
         trailing: Icon(Icons.arrow_forward, color: color),

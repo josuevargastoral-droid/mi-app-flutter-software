@@ -4,11 +4,7 @@ class Sexo {
   final String nombre;
   final String descripcion;
 
-  Sexo({
-    required this.id,
-    required this.nombre,
-    required this.descripcion,
-  });
+  Sexo({required this.id, required this.nombre, required this.descripcion});
 
   factory Sexo.fromJson(Map<String, dynamic> json) {
     return Sexo(
@@ -19,10 +15,6 @@ class Sexo {
   }
 
   Map<String, dynamic> toJson() {
-    return {
-      'id': id,
-      'nombre': nombre,
-      'descripcion': descripcion,
-    };
+    return {'id': id, 'nombre': nombre, 'descripcion': descripcion};
   }
 }

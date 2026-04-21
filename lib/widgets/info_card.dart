@@ -23,15 +23,8 @@ class InfoCard extends StatelessWidget {
     return Card(
       margin: EdgeInsets.all(8.0),
       child: ListTile(
-        leading: Icon(
-          icon,
-          size: 32,
-          color: backgroundColor ?? Colors.blue,
-        ),
-        title: Text(
-          title,
-          style: TextStyle(fontWeight: FontWeight.bold),
-        ),
+        leading: Icon(icon, size: 32, color: backgroundColor ?? Colors.blue),
+        title: Text(title, style: TextStyle(fontWeight: FontWeight.bold)),
         subtitle: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [

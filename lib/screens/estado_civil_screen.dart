@@ -34,13 +34,15 @@ class _EstadoCivilScreenState extends State<EstadoCivilScreen> {
           } else if (snapshot.hasData) {
             return ListView(
               children: snapshot.data!
-                  .map((estadoCivil) => InfoCard(
-                        title: estadoCivil.nombre,
-                        subtitle: 'ID: ${estadoCivil.id}',
-                        description: estadoCivil.descripcion,
-                        icon: Icons.favorite,
-                        backgroundColor: Colors.purple,
-                      ))
+                  .map(
+                    (estadoCivil) => InfoCard(
+                      title: estadoCivil.nombre,
+                      subtitle: 'ID: ${estadoCivil.id}',
+                      description: estadoCivil.descripcion,
+                      icon: Icons.favorite,
+                      backgroundColor: Colors.purple,
+                    ),
+                  )
                   .toList(),
             );
           }

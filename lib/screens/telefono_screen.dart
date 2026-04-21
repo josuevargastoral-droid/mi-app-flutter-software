@@ -33,21 +33,18 @@ class _TelefonoScreenState extends State<TelefonoScreen> {
             return Center(child: Text('Error: ${snapshot.error}'));
           } else if (snapshot.hasData) {
             return ListView(
-              children: snapshot.data!
-                  .map((telefono) {
-                    final persona =
-                        DataService.getPersonaById(telefono.personaId);
-                    return InfoCard(
-                      title: telefono.numero,
-                      subtitle:
-                          '${persona?.nombre ?? 'Desconocido'} - ${telefono.tipo}',
-                      description:
-                          'Principal: ${telefono.principal ? 'Sí' : 'No'}${telefono.extension.isNotEmpty ? ' | Ext: ${telefono.extension}' : ''}',
-                      icon: Icons.phone,
-                      backgroundColor: Colors.red,
-                    );
-                  })
-                  .toList(),
+              children: snapshot.data!.map((telefono) {
+                final persona = DataService.getPersonaById(telefono.personaId);
+                return InfoCard(
+                  title: telefono.numero,
+                  subtitle:
+                      '${persona?.nombre ?? 'Desconocido'} - ${telefono.tipo}',
+                  description:
+                      'Principal: ${telefono.principal ? 'Sí' : 'No'}${telefono.extension.isNotEmpty ? ' | Ext: ${telefono.extension}' : ''}',
+                  icon: Icons.phone,
+                  backgroundColor: Colors.red,
+                );
+              }).toList(),
             );
           }
           return Center(child: Text('No hay datos'));

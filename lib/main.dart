@@ -16,10 +16,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         primarySwatch: Colors.indigo,
         useMaterial3: true,
-        appBarTheme: AppBarTheme(
-          elevation: 0,
-          centerTitle: true,
-        ),
+        appBarTheme: AppBarTheme(elevation: 0, centerTitle: true),
       ),
       home: HomeScreen(),
     );
