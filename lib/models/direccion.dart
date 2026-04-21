@@ -23,13 +23,13 @@ class Direccion {
   factory Direccion.fromJson(Map<String, dynamic> json) {
     return Direccion(
       id: json['id'],
-      personaId: json['personaId'],
-      calle: json['calle'],
-      numero: json['numero'],
-      ciudad: json['ciudad'],
-      provincia: json['provincia'],
-      codigoPostal: json['codigoPostal'],
-      pais: json['pais'],
+      personaId: json['personaId'] ?? 0,
+      calle: json['calle'] ?? 'Sin calle',
+      numero: json['numero'] ?? 'S/N',
+      ciudad: json['ciudad'] ?? 'Sin ciudad',
+      provincia: json['provincia'] ?? 'Sin provincia',
+      codigoPostal: json['codigoPostal'] ?? '00000',
+      pais: json['pais'] ?? 'Sin país',
     );
   }
 

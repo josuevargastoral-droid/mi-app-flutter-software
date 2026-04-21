@@ -21,12 +21,14 @@ class Persona {
   factory Persona.fromJson(Map<String, dynamic> json) {
     return Persona(
       id: json['id'],
-      nombre: json['nombre'],
-      apellido: json['apellido'],
-      cedula: json['cedula'],
-      sexoId: json['sexoId'],
-      email: json['email'],
-      fechaNacimiento: DateTime.parse(json['fechaNacimiento']),
+      nombre: json['nombre'] ?? 'Sin nombre',
+      apellido: json['apellido'] ?? 'Sin apellido',
+      cedula: json['cedula'] ?? 'Sin cédula',
+      sexoId: json['sexoId'] ?? 1,
+      email: json['email'] ?? 'Sin email',
+      fechaNacimiento: json['fechaNacimiento'] != null
+          ? DateTime.parse(json['fechaNacimiento'])
+          : DateTime.now(),
     );
   }
 

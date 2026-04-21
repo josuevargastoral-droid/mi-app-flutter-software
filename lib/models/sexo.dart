@@ -9,8 +9,8 @@ class Sexo {
   factory Sexo.fromJson(Map<String, dynamic> json) {
     return Sexo(
       id: json['id'],
-      nombre: json['nombre'],
-      descripcion: json['descripcion'],
+      nombre: json['nombre'] ?? 'Sin especificar',
+      descripcion: json['descripcion'] ?? 'Sin descripción',
     );
   }
 

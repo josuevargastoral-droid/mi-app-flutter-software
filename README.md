@@ -15,10 +15,12 @@ Aplicación móvil que visualiza información de 5 tablas: Sexo, Persona, Direcc
 ## Instalación
 
 ### Requisitos Previos
+
 - Flutter SDK 3.0.0 o superior
 - Dart SDK 3.0.0 o superior
 
 ### Pasos
+
 ```bash
 # 1. Clonar el repositorio
 git clone <url-del-repositorio>
@@ -78,6 +80,7 @@ lib/
 Este proyecto es parte de una actividad académica.
 
 ---
+
 **Versión**: 1.0.0
 **Flutter**: 3.41.7# Mi Primera Aplicación Móvil con Flutter
 

@@ -13,8 +13,8 @@ class EstadoCivil {
   factory EstadoCivil.fromJson(Map<String, dynamic> json) {
     return EstadoCivil(
       id: json['id'],
-      nombre: json['nombre'],
-      descripcion: json['descripcion'],
+      nombre: json['nombre'] ?? 'Sin estado civil',
+      descripcion: json['descripcion'] ?? 'Sin descripción',
     );
   }
 
