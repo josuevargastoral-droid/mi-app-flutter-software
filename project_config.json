@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "project_name": "Mi Primera Aplicación Móvil con Flutter",
+  "activity": "B21",
+  "academic_period": "2S 2025",
+  "career": "Tecnologías de la Información",
+  "level": "Sexto Semestre",
+  "location": "Sede Esmeraldas",
+  "features": {
+    "tables": [
+      "sexo",
+      "persona",
+      "dirección",
+      "teléfono",
+      "estado_civil"
+    ],
+    "ui_framework": "Flutter Material Design 3",
+    "data_persistence": "Mock Data",
+    "navigation": "Named Routes (Extensible)"
+  },
+  "future_enhancements": [
+    "API Integration",
+    "Local Database (SQLite/Hive)",
+    "Authentication",
+    "Search & Filter",
+    "CRUD Operations",
+    "Export to CSV/PDF",
+    "Dark Mode",
+    "Multi-language Support"
+  ]
+}

@@ -1,0 +1,70 @@
+# Ignorar archivos generados por Flutter
+build/
+ios/.symlinks/
+ios/Flutter/flutter_export_environment.sh
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+
+# Ignorar archivos de IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
+.DS_Store
+*.iml
+*.lock
+
+# Archivos de Dart/Flutter
+*.dart.js
+*.app.dill
+*.dill
+
+# Directorios de caché
+.dart_cache/
+.firebase/
+
+# Archivos de compilación
+*.o
+*.so
+*.dylib
+
+# Archivos ejecutables
+.exe
+.com
+.bat
+.cmd
+.sh
+
+# Archivos de entorno
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.bak
+*~
+
+# Directorios de instalación
+node_modules/
+.gradle/
+.m2/
+
+# Archivos específicos de Android
+android/app/debug/
+android/app/profile/
+android/app/release/
+android/local.properties
+
+# Archivos específicos de iOS
+ios/Pods/
+ios/Podfile.lock
+ios/.generated/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
